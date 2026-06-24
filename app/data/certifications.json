@@ -1,0 +1,71 @@
+{
+  "certifications": [
+    {
+      "id": "AZ-900",
+      "name": "Azure Fundamentals",
+      "level": "Foundational",
+      "skills": ["Cloud Concepts", "Azure Services", "Pricing", "Governance"],
+      "recommended_hours": 10,
+      "pass_threshold": 70,
+      "prerequisite": null,
+      "roles": ["All"]
+    },
+    {
+      "id": "AZ-204",
+      "name": "Azure Developer Associate",
+      "level": "Associate",
+      "skills": ["API Development", "Azure Functions", "Storage", "Containers", "App Service"],
+      "recommended_hours": 20,
+      "pass_threshold": 75,
+      "prerequisite": "AZ-900",
+      "roles": ["Cloud Engineer", "Software Developer"]
+    },
+    {
+      "id": "AZ-400",
+      "name": "Azure DevOps Engineer Expert",
+      "level": "Expert",
+      "skills": ["CI/CD", "Monitoring", "GitHub Actions", "IaC", "Testing"],
+      "recommended_hours": 25,
+      "pass_threshold": 75,
+      "prerequisite": "AZ-204",
+      "roles": ["DevOps Engineer"]
+    },
+    {
+      "id": "AZ-305",
+      "name": "Azure Solutions Architect Expert",
+      "level": "Expert",
+      "skills": ["Architecture", "Security", "Networking", "Cost Optimization", "Reliability"],
+      "recommended_hours": 30,
+      "pass_threshold": 80,
+      "prerequisite": "AZ-204",
+      "roles": ["Cloud Engineer", "Solutions Architect"]
+    },
+    {
+      "id": "DP-203",
+      "name": "Azure Data Engineer Associate",
+      "level": "Associate",
+      "skills": ["Data Pipelines", "Azure Synapse", "Data Lake", "Delta Lake", "Databricks"],
+      "recommended_hours": 22,
+      "pass_threshold": 75,
+      "prerequisite": "AZ-900",
+      "roles": ["Data Engineer"]
+    },
+    {
+      "id": "SC-900",
+      "name": "Security Compliance and Identity Fundamentals",
+      "level": "Foundational",
+      "skills": ["Security Concepts", "Identity", "Compliance", "Azure AD"],
+      "recommended_hours": 12,
+      "pass_threshold": 70,
+      "prerequisite": null,
+      "roles": ["Security Engineer", "All"]
+    }
+  ],
+  "career_paths": {
+    "Cloud Engineer": ["AZ-900", "AZ-204", "AZ-305"],
+    "DevOps Engineer": ["AZ-900", "AZ-204", "AZ-400"],
+    "Data Engineer": ["AZ-900", "DP-203"],
+    "Security Engineer": ["SC-900", "AZ-500"],
+    "Solutions Architect": ["AZ-900", "AZ-204", "AZ-305"]
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "employee_id": "EMP-001",
+    "name": "Alex Rivera",
+    "role": "Cloud Engineer",
+    "team": "TEAM-A",
+    "current_certification": null,
+    "target_certification": "AZ-204",
+    "experience_years": 2,
+    "manager_id": "MGR-001"
+  },
+  {
+    "employee_id": "EMP-002",
+    "name": "Jordan Kim",
+    "role": "DevOps Engineer",
+    "team": "TEAM-A",
+    "current_certification": "AZ-900",
+    "target_certification": "AZ-400",
+    "experience_years": 3,
+    "manager_id": "MGR-001"
+  },
+  {
+    "employee_id": "EMP-003",
+    "name": "Morgan Patel",
+    "role": "Data Engineer",
+    "team": "TEAM-B",
+    "current_certification": "AZ-900",
+    "target_certification": "DP-203",
+    "experience_years": 4,
+    "manager_id": "MGR-002"
+  },
+  {
+    "employee_id": "EMP-004",
+    "name": "Casey Thompson",
+    "role": "Cloud Engineer",
+    "team": "TEAM-B",
+    "current_certification": "AZ-204",
+    "target_certification": "AZ-305",
+    "experience_years": 5,
+    "manager_id": "MGR-002"
+  },
+  {
+    "employee_id": "EMP-005",
+    "name": "Riley Nguyen",
+    "role": "Security Engineer",
+    "team": "TEAM-C",
+    "current_certification": null,
+    "target_certification": "SC-900",
+    "experience_years": 1,
+    "manager_id": "MGR-003"
+  },
+  {
+    "employee_id": "EMP-006",
+    "name": "Drew Santos",
+    "role": "DevOps Engineer",
+    "team": "TEAM-C",
+    "current_certification": "AZ-400",
+    "target_certification": "AZ-305",
+    "experience_years": 6,
+    "manager_id": "MGR-003"
+  }
+]

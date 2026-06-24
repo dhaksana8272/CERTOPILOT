@@ -1,0 +1,68 @@
+[
+  {
+    "learner_id": "L-1001",
+    "employee_id": "EMP-001",
+    "role": "Cloud Engineer",
+    "certification": "AZ-204",
+    "practice_score_avg": 67,
+    "hours_studied": 18,
+    "exam_outcome": "Fail",
+    "weak_topics": ["Azure Functions", "Storage"],
+    "weeks_taken": 5
+  },
+  {
+    "learner_id": "L-1002",
+    "employee_id": "EMP-002",
+    "role": "DevOps Engineer",
+    "certification": "AZ-400",
+    "practice_score_avg": 82,
+    "hours_studied": 24,
+    "exam_outcome": "Pass",
+    "weak_topics": [],
+    "weeks_taken": 6
+  },
+  {
+    "learner_id": "L-1003",
+    "employee_id": "EMP-003",
+    "role": "Data Engineer",
+    "certification": "DP-203",
+    "practice_score_avg": 74,
+    "hours_studied": 20,
+    "exam_outcome": "Pass",
+    "weak_topics": ["Databricks"],
+    "weeks_taken": 4
+  },
+  {
+    "learner_id": "L-1004",
+    "employee_id": "EMP-004",
+    "role": "Cloud Engineer",
+    "certification": "AZ-305",
+    "practice_score_avg": 78,
+    "hours_studied": 28,
+    "exam_outcome": "Pass",
+    "weak_topics": ["Cost Optimization"],
+    "weeks_taken": 7
+  },
+  {
+    "learner_id": "L-1005",
+    "employee_id": "EMP-005",
+    "role": "Security Engineer",
+    "certification": "SC-900",
+    "practice_score_avg": 60,
+    "hours_studied": 8,
+    "exam_outcome": "Fail",
+    "weak_topics": ["Azure AD", "Compliance"],
+    "weeks_taken": 3
+  },
+  {
+    "learner_id": "L-1006",
+    "employee_id": "EMP-006",
+    "role": "DevOps Engineer",
+    "certification": "AZ-305",
+    "practice_score_avg": 55,
+    "hours_studied": 12,
+    "exam_outcome": "Fail",
+    "weak_topics": ["Networking", "Security", "Cost Optimization"],
+    "weeks_taken": 4
+  }
+]

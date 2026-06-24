@@ -1,0 +1,82 @@
+Quarterly Learning Performance Summary (Synthetic - Demo Only)
+
+QUARTER OVERVIEW
+================
+Reporting Period: Q3 Synthetic Demo Data
+All figures are synthetic and for demonstration purposes only.
+
+ORGANISATION-WIDE METRICS
+===========================
+Total employees enrolled in certification programmes: 48
+Total certifications attempted this quarter: 31
+Total certifications passed this quarter: 21
+Overall pass rate: 68 percent
+Average study time across all learners: 21 hours
+Average practice score before exam: 72 percent
+
+TEAM PERFORMANCE BREAKDOWN
+============================
+
+TEAM-A (Cloud and DevOps):
+- Employees: 12
+- Certifications attempted: 8
+- Pass rate: 75 percent
+- Average study hours: 23
+- Risk level: Low
+
+TEAM-B (Data and Architecture):
+- Employees: 10
+- Certifications attempted: 7
+- Pass rate: 71 percent
+- Average study hours: 22
+- Risk level: Low
+
+TEAM-C (Security and DevOps):
+- Employees: 8
+- Certifications attempted: 6
+- Pass rate: 50 percent
+- Average study hours: 14
+- Risk level: High - capacity-constrained team
+
+CERTIFICATION PASS RATE BY TYPE
+=================================
+AZ-900 (Foundational): 92 percent pass rate
+SC-900 (Foundational): 80 percent pass rate
+AZ-204 (Associate): 65 percent pass rate
+DP-203 (Associate): 70 percent pass rate
+AZ-400 (Expert): 58 percent pass rate
+AZ-305 (Expert): 55 percent pass rate
+
+KEY OBSERVATIONS
+================
+
+Observation 1: Study Hours Correlation
+Learners with more than 20 study hours show 78 percent pass rate.
+Learners with fewer than 15 study hours show 42 percent pass rate.
+The 20-hour threshold is a critical predictor of success.
+
+Observation 2: Practice Score Predictor
+Learners scoring above 75 percent on practice tests pass at 88 percent rate.
+Learners scoring below 65 percent on practice tests pass at only 31 percent rate.
+Practice score is the strongest single predictor of exam outcome.
+
+Observation 3: Readiness Index Formula
+Readiness Index = (practice_score x 0.6) + (hours_ratio x 40)
+Where hours_ratio = hours_studied divided by recommended_hours, capped at 1.0
+
+Readiness Index above 70: High confidence in passing
+Readiness Index 55 to 70: Moderate confidence, additional preparation recommended
+Readiness Index below 55: Low confidence, defer exam scheduling
+
+Observation 4: Team Capacity Risk
+Teams with average meeting hours above 20 show significantly lower completion rates.
+TEAM-C is flagged as high capacity risk due to combined on-call and sprint load.
+Manager action recommended: Reduce meeting load or defer certifications for TEAM-C.
+
+RECOMMENDATIONS FOR NEXT QUARTER
+===================================
+1. Implement learning protection windows for all teams (block 2 hours per day)
+2. Require 75 percent practice score before allowing exam booking
+3. Reduce certification targets for TEAM-C until sprint load normalises
+4. Introduce peer study groups for Expert-level certifications
+5. Use readiness index to gate exam scheduling automatically

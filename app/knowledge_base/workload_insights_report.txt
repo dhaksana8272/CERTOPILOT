@@ -1,0 +1,79 @@
+Workload and Learning Correlation Report (Synthetic - Demo Only)
+
+EXECUTIVE SUMMARY
+=================
+This report analyses the relationship between employee workload patterns and certification
+study completion rates. All data is synthetic and for demonstration purposes only.
+
+KEY FINDINGS
+============
+
+Finding 1: Meeting Overload Reduces Study Completion
+Employees with more than 20 meeting hours per week show 45 percent lower study completion rates.
+High meeting load leaves insufficient cognitive capacity for effective learning.
+Recommendation: Protect at least 2 hours of uninterrupted focus time for learning.
+
+Finding 2: Optimal Study Window
+Employees completing certifications successfully averaged 12 to 18 meeting hours per week.
+Employees with at least 15 focus hours per week showed significantly stronger outcomes.
+Certification pass rates are highest when meeting hours are below 18 and focus hours exceed 15.
+
+Finding 3: Sprint Impact on Learning
+Active sprint periods reduce effective study time by approximately 30 percent.
+Learners in sprint weeks should reduce daily study targets by half to avoid burnout.
+Post-sprint recovery weeks are good opportunities for intensive catch-up sessions.
+
+Finding 4: On-Call Rotation Effect
+Employees on active on-call rotations show irregular study patterns.
+Recommended approach: Pause intensive exam preparation during on-call weeks.
+Light review sessions of 30 minutes maximum are appropriate during on-call periods.
+
+WORKLOAD RISK CATEGORIES
+========================
+
+High Risk (Study completion likely to fail):
+- Meeting hours greater than 22 per week
+- On-call AND sprint active simultaneously
+- Less than 8 focus hours per week
+- Available study days fewer than 3 per week
+
+Moderate Risk (Study completion may be affected):
+- Meeting hours between 18 and 22 per week
+- Sprint active without on-call
+- Focus hours between 8 and 15 per week
+- Available study days equal to 3 or 4 per week
+
+Low Risk (Optimal study conditions):
+- Meeting hours fewer than 18 per week
+- No sprint and no on-call
+- Focus hours greater than 15 per week
+- Available study days equal to 5 per week
+
+STUDY SCHEDULING RECOMMENDATIONS
+=================================
+
+Morning Learners:
+- Best window: 7 AM to 9 AM before meetings start
+- Second best: Lunch break 12 PM to 1 PM
+- Avoid: Post-5 PM sessions as retention drops
+
+Afternoon Learners:
+- Best window: 1 PM to 3 PM in the afternoon focus block
+- Second best: 4 PM to 5 PM end-of-day wind down
+- Avoid: Right after standup meetings when context switching is high
+
+Evening Learners:
+- Best window: 7 PM to 9 PM
+- Ensure at least 2 hours gap after work to reset cognitive load
+- Limit to 90-minute sessions to maintain retention
+
+CAPACITY ALLOCATION FORMULA
+============================
+Available study hours per week = (40 - meeting_hours - admin_hours) x 0.15
+
+Example:
+Employee with 22 meeting hours and 5 admin hours:
+Available = (40 - 22 - 5) x 0.15 = 1.95 hours per week
+
+Employee with 10 meeting hours and 3 admin hours:
+Available = (40 - 10 - 3) x 0.15 = 4.05 hours per week

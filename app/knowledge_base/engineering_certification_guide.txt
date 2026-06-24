@@ -1,0 +1,114 @@
+Engineering Certification Enablement Guide (Synthetic - Demo Only)
+
+OVERVIEW
+========
+This guide covers Azure certification tracks for engineering roles within the organisation.
+All data in this document is synthetic and for demonstration purposes only.
+
+ROLE-BASED CERTIFICATION MAP
+=============================
+
+Cloud Engineer:
+- Primary Certification: AZ-204 (Azure Developer Associate)
+- Secondary Certification: AZ-305 (Azure Solutions Architect Expert)
+- Foundational: AZ-900 (Azure Fundamentals)
+
+DevOps Engineer:
+- Primary Certification: AZ-400 (Azure DevOps Engineer Expert)
+- Secondary Certification: AZ-305 (Azure Solutions Architect Expert)
+- Foundational: AZ-900 (Azure Fundamentals)
+
+Data Engineer:
+- Primary Certification: DP-203 (Azure Data Engineer Associate)
+- Foundational: AZ-900 (Azure Fundamentals)
+
+Security Engineer:
+- Primary Certification: SC-900 (Security Compliance and Identity Fundamentals)
+- Advanced: AZ-500 (Azure Security Engineer Associate)
+
+AZ-204 AZURE DEVELOPER ASSOCIATE
+==================================
+Skills Covered:
+- Develop Azure compute solutions using App Service and Azure Functions
+- Develop for Azure storage including Blob Storage and Cosmos DB
+- Implement Azure security including authentication and authorisation
+- Monitor troubleshoot and optimise Azure solutions
+- Connect to and consume Azure services and third-party services using API Management
+
+Recommended Study Approach:
+- Minimum 20 study hours
+- Focus on hands-on labs with Azure sandbox
+- Priority topics: Azure Functions, Storage, App Service
+- Attempt practice tests at minimum 75 percent score before exam
+- Review Microsoft Learn modules for AZ-204
+
+AZ-400 AZURE DEVOPS ENGINEER EXPERT
+=====================================
+Skills Covered:
+- Configure processes and communications
+- Design and implement source control using Git and GitHub
+- Design and implement build and release pipelines
+- Develop a security and compliance plan
+- Implement an instrumentation strategy using Azure Monitor
+
+Recommended Study Approach:
+- Minimum 25 study hours
+- Focus on CI/CD pipeline implementation labs
+- Priority topics: GitHub Actions, Azure Pipelines, IaC with Bicep or Terraform
+- Attempt practice tests at minimum 75 percent score before exam
+- Prerequisite: AZ-204 or equivalent experience
+
+AZ-305 AZURE SOLUTIONS ARCHITECT EXPERT
+=========================================
+Skills Covered:
+- Design identity governance and monitoring solutions
+- Design data storage solutions
+- Design business continuity solutions
+- Design infrastructure solutions including networking and compute
+
+Recommended Study Approach:
+- Minimum 30 study hours
+- Focus on case study style questions
+- Priority topics: Network topology, Cost optimisation, Reliability patterns
+- Attempt practice tests at minimum 80 percent score before exam
+
+DP-203 AZURE DATA ENGINEER ASSOCIATE
+======================================
+Skills Covered:
+- Design and implement data storage
+- Design and develop data processing using Azure Synapse
+- Design and implement data security
+- Monitor and optimise data storage and data processing
+
+Recommended Study Approach:
+- Minimum 22 study hours
+- Focus on Azure Synapse Analytics and Azure Data Lake
+- Priority topics: Databricks, Delta Lake, Pipeline orchestration
+
+SC-900 SECURITY COMPLIANCE AND IDENTITY FUNDAMENTALS
+======================================================
+Skills Covered:
+- Describe the concepts of security compliance and identity
+- Describe the capabilities of Microsoft Entra
+- Describe the capabilities of Microsoft security solutions
+- Describe the capabilities of Microsoft compliance solutions
+
+Recommended Study Approach:
+- Minimum 12 study hours
+- Foundation level suitable for all roles
+- Priority topics: Zero Trust model, Microsoft Entra ID, Compliance Manager
+
+RECOMMENDED STUDY PATTERN
+===========================
+- 1 to 2 hours of focused study daily
+- Weekly assessment checkpoints using practice tests
+- Target 75 percent or higher on practice scores before scheduling exam
+- Study in consistent focus blocks of 90 minutes rather than scattered short sessions
+- Avoid study sessions during high-meeting days
+
+LEARNING RESOURCES
+==================
+- Microsoft Learn: learn.microsoft.com
+- Microsoft Documentation: docs.microsoft.com
+- Azure free sandbox environments available through Microsoft Learn
+- Official practice assessments available in Certification portal
